@@ -1,4 +1,4 @@
 # Welcome to the react-community wiki!
 
 Pages:
- - [Rest api](https://google.com) explanation
+ - [Rest api](/ReactPoland/react-community/wiki/Rest-api-methods) explanation
