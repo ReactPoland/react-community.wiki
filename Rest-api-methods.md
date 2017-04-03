@@ -5,6 +5,9 @@ Please be free in use of them and I hope u don't face with bugs.
 
 [Ask](https://github.com/ReactPoland/react-community/issues) the question if you don't understand anything. 
 ## Methods
+ - ### General
+   - [/login](http://google.com) - authorization (write user in session)
+   - [/logout](http://google.com) - remove user from session
  - ### Markers
    - [/map/addMarker](http://google.com) - put new market to the db
    - [/map/loadMarkers](http://google.com) - fetch list markers
