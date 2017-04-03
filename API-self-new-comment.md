@@ -8,4 +8,4 @@ You can create new comment using current route. Example:
 }
 ```
 
-**Warning!** You have been authorized on the page before See how to [authorize](http://google.com).
+**Warning!** You have been authorized on the page before See how to [authorize](/ReactPoland/react-community/wiki/API-general-login).
