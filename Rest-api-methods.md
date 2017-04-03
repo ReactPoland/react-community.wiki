@@ -23,4 +23,4 @@ Please be free in use of them and I hope u don't face with bugs.
    - [/user/loadUsers](http://google.com) - show user list
    - [/user/removeUser](http://google.com) - remove user from database
  - ### self (methods related with session user)
-   - [/self/newComment](/ReactPoland/react-community/wiki/API-create-new-comment) - add new comment for article
+   - [/self/newComment](/ReactPoland/react-community/wiki/API-self-create-new-comment) - add new comment for article
