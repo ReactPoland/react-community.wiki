@@ -1,10 +1,10 @@
 ## Info
 You can create new comment using current route. Example:
 ```
-// POST /api/user/addUser HTTP/1.1
+// POST /api/self/newComment HTTP/1.1
 {
-    "firstName": "Alan",
-    "lastName": "Turing"
+    "body": "bla bla comment",
+    "articleId": 27
 }
 ```
 
