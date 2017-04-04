@@ -1,5 +1,5 @@
 ## Description
-Here is a temporally solution and will be changed. For now there no any authorization flow and you can just put any user what you want.
+Here is a **temporally solution** and will be changed. For now there no any authorization flow and you can just put any user what you want.
 
 
 How to authorize user. Here is an example:
